@@ -1,12 +1,19 @@
+Watch app_demo_FINAL in [app_demos folder](https://github.com/annazelenka/RecipeStorage/tree/master/app_demos) at given timestamps
+
+
 - [X] **1. Your app has multiple views**
    - RecipeStorage has multiple screens with multiple different views on them
-   - throughout demo
+   - Timestamps: throughout demo
+
 
 <br/>
 
 
 - [X] **2. Your app interacts with a database (e.g. Parse)**
    - RecipeStorage uses Parse to store user-created recipes
+   - Timestamps: none
+![screenshot](https://imgur.com/a/goWWiY0.jpg)
+
 
 <br/>
 
